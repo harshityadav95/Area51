@@ -1,3 +1,12 @@
+# DEPRECATED: Use src/ui/components.py instead.
+# This legacy module is retained temporarily for reference and will be removed in a future cleanup.
+# New code must not import this module.
+import warnings as _warnings
+_warnings.warn(
+    "lib_ui.ui_ingest is deprecated; use src.ui.components",
+    DeprecationWarning,
+    stacklevel=2,
+)
 import streamlit as st
 
 

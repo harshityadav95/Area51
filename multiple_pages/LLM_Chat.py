@@ -1,3 +1,12 @@
+# DEPRECATED: Use src/pages/llm_chat_page.py instead.
+# This legacy module is retained temporarily for reference and will be removed in a future cleanup.
+# New code must not import this module.
+import warnings as _warnings
+_warnings.warn(
+    "multiple_pages.LLM_Chat is deprecated; use src.pages.llm_chat_page.render",
+    DeprecationWarning,
+    stacklevel=2,
+)
 import streamlit as st
 import google.generativeai as gpt
 from lib_google.lib_gemini import *

@@ -167,3 +167,29 @@ cython_debug/
 ## Add folder name secrets to .gitignore
 secrets/
 
+
+# --- Additional global ignores (added by refactor) ---
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.code-workspace
+.history/
+
+# Tool caches
+.ruff_cache/
+.qodana/
+
+# Streamlit runtime (keep config.toml tracked)
+.streamlit/*
+!.streamlit/config.toml

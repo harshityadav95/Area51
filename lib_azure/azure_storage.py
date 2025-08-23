@@ -1,3 +1,12 @@
+# DEPRECATED: Use src/services/azure_storage_service.py instead.
+# This legacy module is retained temporarily for reference and will be removed in a future cleanup.
+# New code must not import this module.
+import warnings as _warnings
+_warnings.warn(
+    "lib_azure.azure_storage is deprecated; use src.services.azure_storage_service.AzureStorageService",
+    DeprecationWarning,
+    stacklevel=2,
+)
 import streamlit as st
 from azure.storage.blob import BlobServiceClient, BlobClient, ContainerClient
 

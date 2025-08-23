@@ -1,3 +1,12 @@
+# DEPRECATED: Use src/pages/data_ingestion_page.py instead.
+# This legacy module is retained temporarily for reference and will be removed in a future cleanup.
+# New code must not import this module.
+import warnings as _warnings
+_warnings.warn(
+    "multiple_pages.Data_Ingestion is deprecated; use src.pages.data_ingestion_page.render",
+    DeprecationWarning,
+    stacklevel=2,
+)
 import streamlit as st
 from lib_azure.azure_storage import get_blob_service_client, list_blob_containers, file_user_upload
 import lib_custom.lib_config
